@@ -1,0 +1,20 @@
+{
+  "name": "roc-date",
+  "version": "0.1.0",
+  "description": "Convert between ROC (Minguo) and Gregorian dates, with weekday.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "taiwan",
+    "roc",
+    "minguo",
+    "date"
+  ]
+}
